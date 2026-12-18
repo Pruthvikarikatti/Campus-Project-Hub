@@ -36,3 +36,10 @@ BCA Mini Project
 ## Project Status
 The project demonstrates Git and GitHub version control,
 branch management, merging and collaboration workflows.
+## Contribution Guidelines
+
+1. Create a separate branch for every new feature.
+2. Write meaningful commit messages.
+3. Test changes before submitting them.
+4. Create a Pull Request for review.
+5. Merge changes after approval.
