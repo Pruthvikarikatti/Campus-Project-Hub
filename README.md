@@ -32,3 +32,7 @@ to demonstrate Git and GitHub version control operations.
 
 ## Author
 BCA Mini Project
+
+## Project Status
+The project demonstrates Git and GitHub version control,
+branch management, merging and collaboration workflows.
