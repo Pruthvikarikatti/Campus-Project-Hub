@@ -43,3 +43,6 @@ branch management, merging and collaboration workflows.
 3. Test changes before submitting them.
 4. Create a Pull Request for review.
 5. Merge changes after approval.
+## Version History
+
+- v1.0 – Initial stable version of Campus Project Hub.
