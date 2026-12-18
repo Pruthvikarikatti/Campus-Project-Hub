@@ -27,3 +27,7 @@ Campus Project Hub is a sample student project website developed to demonstrate 
 
 ## 5. Conclusion
 This project demonstrates how Git and GitHub help developers track code changes, maintain project history, manage branches and collaborate efficiently.
+## Rebase Demonstration
+
+This section was added on a separate feature branch
+to demonstrate Git rebase operations.
