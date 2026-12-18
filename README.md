@@ -55,3 +55,8 @@ and GitHub collaboration to manage development.
 
 A pre-commit hook is configured to validate
 the HTML homepage before creating a commit.
+
+## Git Hooks Demonstration
+
+This project uses a pre-commit hook to validate
+the homepage before creating commits.
