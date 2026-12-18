@@ -50,3 +50,8 @@ branch management, merging and collaboration workflows.
 
 The project uses Git branches, commits, merging
 and GitHub collaboration to manage development.
+
+## Git Hooks
+
+A pre-commit hook is configured to validate
+the HTML homepage before creating a commit.
