@@ -46,3 +46,7 @@ branch management, merging and collaboration workflows.
 ## Version History
 
 - v1.0 – Initial stable version of Campus Project Hub.
+## Development Workflow
+
+The project uses Git branches, commits, merging
+and GitHub collaboration to manage development.
